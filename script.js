@@ -9,3 +9,9 @@ else{
 for (let i = 0; i <= 10; i++) {
 console.log(i);
 }
+
+const tecnologias = ["HTML", "CSS", "JavaScript", "Git"];
+
+tecnologias.forEach(function(item) {
+    console.log(item);
+});
