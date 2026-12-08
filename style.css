@@ -1,0 +1,12 @@
+.caixa {
+  width: 200px;
+  padding: 20px;
+  margin-bottom: 15px;
+  background-color: lightgray;
+  border: 3px solid gray;
+}
+
+.ativa {
+  background-color: rgb(238, 144, 216);
+  border-color: rgb(128, 0, 96);
+}
